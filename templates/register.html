@@ -1,0 +1,75 @@
+{% extends "base.html" %} {% block content %}
+<div
+  class="row justify-content-center align-items-center"
+  style="min-height: 60vh"
+>
+  <div class="col-md-6 col-lg-5">
+    <div class="text-center mb-4">
+      <h2 class="fw-bold">Create Account</h2>
+      <p class="text-muted">Join the library system</p>
+    </div>
+
+    <div class="card shadow-lg border-0">
+      <div class="card-body p-4 p-md-5">
+        <form method="POST">
+          <div class="mb-3">
+            <label class="form-label fw-bold small text-uppercase text-muted"
+              >Username</label
+            >
+            <input
+              type="text"
+              name="username"
+              class="form-control bg-light"
+              required
+            />
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label fw-bold small text-uppercase text-muted"
+              >Class Room Number</label
+            >
+            <div class="input-group">
+              <span class="input-group-text bg-light border-end-0"
+                ><i class="fas fa-school text-muted"></i
+              ></span>
+              <input
+                type="text"
+                name="class_number"
+                class="form-control bg-light border-start-0 ps-0"
+                placeholder="e.g. Grade 11-A"
+                required
+              />
+            </div>
+            <div class="form-text small">
+              <i class="fas fa-info-circle me-1"></i> Needed for book tracking.
+            </div>
+          </div>
+
+          <div class="mb-4">
+            <label class="form-label fw-bold small text-uppercase text-muted"
+              >Password</label
+            >
+            <input
+              type="password"
+              name="password"
+              class="form-control bg-light"
+              required
+            />
+          </div>
+
+          <button
+            class="btn btn-success w-100 rounded-pill py-2 fw-bold shadow-sm mb-3"
+          >
+            Sign Up
+          </button>
+
+          <div class="text-center">
+            <small class="text-muted">Already registered?</small>
+            <a href="/login" class="fw-bold text-decoration-none">Login Here</a>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}
